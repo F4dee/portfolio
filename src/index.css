@@ -1,0 +1,91 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-paper: var(--theme-paper);
+  --color-surface: var(--theme-surface);
+  --color-surface-subtle: var(--theme-surface-subtle);
+  --color-ink: var(--theme-ink);
+  --color-ink-secondary: var(--theme-ink-secondary);
+  --color-ink-muted: var(--theme-ink-muted);
+  --color-hairline: var(--theme-hairline);
+  --color-accent: var(--theme-accent);
+  --color-accent-soft: var(--theme-accent-soft);
+}
+
+:root {
+  --theme-paper: #F8F7F4;
+  --theme-surface: #FFFFFF;
+  --theme-surface-subtle: #F1EFEA;
+  --theme-ink: #161513;
+  --theme-ink-secondary: #4F4D47;
+  --theme-ink-muted: #7A766E;
+  --theme-hairline: #E4E1DA;
+  --theme-accent: #B34D2A;
+  --theme-accent-soft: #F6E9E3;
+}
+
+.dark {
+  --theme-paper: #111110;
+  --theme-surface: #181816;
+  --theme-surface-subtle: #201F1C;
+  --theme-ink: #F2F0EB;
+  --theme-ink-secondary: #B2AEA5;
+  --theme-ink-muted: #827E75;
+  --theme-hairline: #2A2925;
+  --theme-accent: #DE7A58;
+  --theme-accent-soft: #2A1D18;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-padding-top: 5.5rem;
+  }
+
+  body {
+    background-color: var(--theme-paper);
+    color: var(--theme-ink);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.delay-100 {
+  animation-delay: 100ms;
+}
+
+.delay-200 {
+  animation-delay: 200ms;
+}
+
+.delay-300 {
+  animation-delay: 300ms;
+}
+
+.delay-400 {
+  animation-delay: 400ms;
+}
+
+/* Subtle editorial dot grid for schematic previews */
+.editorial-grid-bg {
+  background-image: radial-gradient(var(--theme-hairline) 1px, transparent 1px);
+  background-size: 18px 18px;
+}
