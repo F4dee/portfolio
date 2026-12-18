@@ -27,9 +27,9 @@ export const projects = [
     category: 'Web & Mobile',
     tag: 'Capstone · In Progress',
     year: '2026',
-    role: '4-member team · CIT-U',
+    role: 'Campus Map, Routing & Reports · 4-member team',
     summary:
-      'Emergency drill and evacuation app built for CIT-U across a React + Vite web dashboard and a Capacitor Android app on Firebase.',
+      'Emergency drill and evacuation app for CIT-U across a React + Vite web dashboard and Capacitor Android app on Firebase. My role covers Campus Map, Routing & Reports.',
     highlights: [
       '4-member team; React + Vite web app and Capacitor Android app on Firebase for CIT-U',
       'Built campus setup, Dijkstra evacuation routing, QR check-in sheets, and drill reports',

@@ -15,9 +15,11 @@ export default function AboutSection() {
               been building full-stack web and mobile projects.
             </p>
             <p>
-              Right now I&rsquo;m especially interested in software QA alongside UI/UX design. On
-              our capstone project, Hudyat, I wrote unit tests for the evacuation routing, drill
-              report, and campus services and set up CI runs on GitHub Actions.
+              Right now I&rsquo;m focused on software QA alongside UI/UX design. On our capstone
+              project, Hudyat, I handle the Campus Map, Routing &amp; Reports module, building the
+              campus setup, Dijkstra evacuation routing, QR check-in sheets, and drill report views
+              and Firestore data, plus writing unit tests for the routing, report, and campus
+              services with CI on GitHub Actions.
             </p>
             <p className="pt-1 text-xs text-faint">
               Strengths: {softSkills.join(' · ')}
