@@ -50,7 +50,7 @@ export default function WorkSection() {
           {visibleProjects.map((project) => (
             <article
               key={project.id}
-              className="rounded-xl border border-line bg-card p-6 transition-colors hover:border-faint/50"
+              className="rounded-xl border border-line bg-card/85 p-6 backdrop-blur-[2px] transition-colors hover:border-faint/50"
             >
               <div className="flex flex-wrap items-baseline justify-between gap-2">
                 <div>

@@ -12,7 +12,7 @@ export default function Navbar({ theme, onToggleTheme }) {
   const [open, setOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-30 border-b border-line/80 bg-bg/90 backdrop-blur-md">
+    <header className="sticky top-0 z-30 border-b border-line/80 bg-bg/75 backdrop-blur-md">
       <div className="mx-auto flex max-w-4xl items-center justify-between px-6 py-4">
         <a href="#top" className="text-sm font-semibold tracking-tight text-fg">
           {profile.shortName}

@@ -33,15 +33,26 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-bg text-fg">
-      <Navbar theme={theme} onToggleTheme={handleToggleTheme} />
-      <main>
-        <Hero />
-        <WorkSection />
-        <AboutSection />
-        <ContactSection />
-      </main>
-      <Footer />
+    <div className="relative min-h-screen overflow-x-clip bg-bg text-fg">
+      {/* Subtle top canvas background */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none fixed inset-x-0 top-0 z-0 h-[560px]"
+      >
+        <div className="site-bg-glow absolute inset-0" />
+        <div className="site-bg-grid absolute inset-0" />
+      </div>
+
+      <div className="relative z-10">
+        <Navbar theme={theme} onToggleTheme={handleToggleTheme} />
+        <main>
+          <Hero />
+          <WorkSection />
+          <AboutSection />
+          <ContactSection />
+        </main>
+        <Footer />
+      </div>
     </div>
   );
 }

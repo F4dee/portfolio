@@ -48,3 +48,37 @@
     color: var(--c-fg);
   }
 }
+
+/* Subtle top architectural grid + soft ambient light (fades cleanly into page) */
+.site-bg-grid {
+  background-image:
+    linear-gradient(to right, rgba(17, 17, 19, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(17, 17, 19, 0.045) 1px, transparent 1px);
+  background-size: 32px 32px;
+  mask-image: radial-gradient(ellipse 75% 65% at 50% 0%, #000 25%, transparent 100%);
+  -webkit-mask-image: radial-gradient(ellipse 75% 65% at 50% 0%, #000 25%, transparent 100%);
+}
+
+.dark .site-bg-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+}
+
+.site-bg-glow {
+  background: radial-gradient(
+    ellipse 75% 50% at 50% -10%,
+    rgba(37, 99, 235, 0.075),
+    rgba(148, 163, 184, 0.03) 45%,
+    transparent 75%
+  );
+}
+
+.dark .site-bg-glow {
+  background: radial-gradient(
+    ellipse 75% 50% at 50% -10%,
+    rgba(96, 165, 250, 0.11),
+    rgba(148, 163, 184, 0.035) 45%,
+    transparent 75%
+  );
+}
