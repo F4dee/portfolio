@@ -25,7 +25,7 @@ export const projects = [
     title: 'Hudyat',
     subtitle: 'Campus Emergency Drill & Evacuation System',
     category: 'Web & Mobile',
-    tag: 'Capstone Project',
+    tag: 'Capstone · In Progress',
     year: '2026',
     role: '4-member team · CIT-U',
     summary:
