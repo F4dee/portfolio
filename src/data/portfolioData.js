@@ -36,7 +36,7 @@ export const projects = [
       'Wrote unit tests for routing, report, and campus services with CI on GitHub Actions',
     ],
     tech: ['React', 'Vite', 'Capacitor Android', 'Firebase', 'Unit Tests', 'GitHub Actions'],
-    githubUrl: 'https://github.com/F4dee',
+    githubUrl: 'https://github.com/tirins00/Hudyat',
   },
   {
     id: 'borrowing',
@@ -54,7 +54,7 @@ export const projects = [
       'Applied Vertical Slice Architecture across all three apps and used Retrofit for API calls',
     ],
     tech: ['React', 'Spring Boot', 'MySQL', 'Android', 'Retrofit', 'REST API'],
-    githubUrl: 'https://github.com/F4dee',
+    githubUrl: 'https://github.com/F4dee/EquipmentBorrowingSystem',
   },
   {
     id: 'lfdesk',
@@ -72,7 +72,7 @@ export const projects = [
       'Moved the original Thymeleaf pages to a React app with API-based login and sign-up',
     ],
     tech: ['React', 'Spring Boot', 'MySQL', 'REST API', 'Thymeleaf Migration'],
-    githubUrl: 'https://github.com/F4dee',
+    githubUrl: 'https://github.com/F4dee/LF-Frontdesk',
   },
   {
     id: 'pawthway',
@@ -90,7 +90,7 @@ export const projects = [
       'Automated email reminders for appointments scheduled within the next 24 hours',
     ],
     tech: ['PHP', 'MySQL', 'HTML5', 'CSS', 'JavaScript'],
-    githubUrl: 'https://github.com/F4dee',
+    githubUrl: 'https://github.com/JhecyLeigh/PAWthway',
   },
 ];
 
